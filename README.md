@@ -1,15 +1,36 @@
-# MyMainPage
+# Serdar Selcuk — Main Page
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.
+Personal portfolio / resume page for **Serdar Selcuk**, Software Engineer and
+Android Development Specialist at JP Morgan Chase.
 
-## Development server
+**Live site:** https://serdarselcuk.github.io/my_main_page/
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## What's on the page
 
-## Code scaffolding
+- Hero with headline results (350 ms faster loads, 20% page-load improvement,
+  100% scenario coverage, 30% AI-assisted productivity lift)
+- Experience: JP Morgan Chase (Columbus, OH — present; Plano, TX — Jul 2022–Nov 2025)
+  and Technology Hub / Silicon Valley Bank (Jul 2020–Jun 2022)
+- Technical skills, selected projects, and education
+  (Master's, North American University, GPA 3.88)
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## How it's built
 
-## Build
+- Angular source lives in `src/` (`src/app/app.component.html` + `.css`).
+- `docs/index.html` is a self-contained build of the same page (inline CSS,
+  no JavaScript framework needed) so GitHub Pages can serve it directly.
+- The `gh-pages` branch carries the same self-contained `index.html` at its root.
 
-npm run deploy:gh
+## Development
+
+```bash
+npm install
+npm start        # ng serve → http://localhost:4200/
+npm run build    # ng build
+```
+
+## Contact
+
+- Email: dev.s.seljuk@gmail.com
+- LinkedIn: https://www.linkedin.com/in/serdar-selcuk-software-engineer/
+- GitHub: https://github.com/serdarselcuk
